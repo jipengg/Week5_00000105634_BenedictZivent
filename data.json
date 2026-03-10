@@ -1,17 +1,48 @@
 [
     {
-    "name": "John Doe",
-    "email": "john@example.com",
-    "photo_url": "https://randomuser.me/api/portraits/men/1.jpg"
+    "name": "Stephen Curry",
+    "email": "curry30@gmail.com",
+    "photo_url": "curry.jpg"
+   
     },
     {
-    "name": "Jane Smith",
-    "email": "jane@example.com",
-    "photo_url": "https://randomuser.me/api/portraits/women/2.jpg"
+    "name": "Kevin Durant",
+    "email": "durant35@gmail.com",
+    "photo_url": "durant.jpg"
     },
     {
-    "name": "Michael Lee",
-    "email": "michael@example.com",
-    "photo_url": "https://randomuser.me/api/portraits/men/3.jpg"
+    "name": "Kyrie Irving",
+    "email": "kyrie.irving@gmail.com",
+    "photo_url": "irving.jpg"
+    },
+    
+    {
+    "name": "Lebron James",
+    "email": "lebron.james@gmail.com",
+    "photo_url": "james nangis.jpg"
+    },
+
+      {
+    "name": "Michael Jordan",
+    "email": "michael.jordan@gmail.com",
+    "photo_url": "michael jordan.jpg"
+    },
+
+      {
+    "name": "Kahwi Leonard",
+    "email": "kahwi.leonard@gmail.com",
+    "photo_url": "kahwi.jpg"
+    },
+
+      {
+    "name": "Klay Thompson",
+    "email": "klay.thompson@gmail.com",
+    "photo_url": "klay.jpg"
+    },
+
+      {
+    "name": "Lamelo Ball",
+    "email": "lamelo.ball@gmail.com",
+    "photo_url": "lamelo.jpg"
     }
 ]
